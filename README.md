@@ -12,6 +12,15 @@
 [![Focus](https://img.shields.io/badge/Focus-AI_%C2%B7_Bots_%C2%B7_Apps-12b374?style=for-the-badge)](#-what-i-build)
 [![Learning in public](https://img.shields.io/badge/Learning-in_public-0a7a4c?style=for-the-badge)](#-currently-building--learning)
 
+**Live projects:**
+
+[![🌿 Clara — Live](https://img.shields.io/badge/%F0%9F%8C%BF_Clara-Live_app-12b374?style=for-the-badge)](https://clara.iphr.qzz.io/app)
+[![⚡ Relay Academy — Live](https://img.shields.io/badge/%E2%9A%A1_Relay_Academy-relay.iphr.qzz.io-f59e0b?style=for-the-badge)](https://relay.iphr.qzz.io)
+[![⚡ Relay Academy — Repo](https://img.shields.io/badge/%E2%9A%A1_Relay_Academy-Repository-181717?style=for-the-badge&logo=github)](https://github.com/behnoudet/relay-academy)
+
+🌿 **Clara:** [clara.iphr.qzz.io/app](https://clara.iphr.qzz.io/app) · [github.com/behnoudet/clara](https://github.com/behnoudet/clara)
+⚡ **Relay Academy — آکادمی رله و حفاظت:** [relay.iphr.qzz.io](https://relay.iphr.qzz.io) · [github.com/behnoudet/relay-academy](https://github.com/behnoudet/relay-academy)
+
 </div>
 
 ---
