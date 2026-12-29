@@ -47,14 +47,12 @@ I'm a developer who likes turning ideas into **real, shipped products** — not 
 
 ## ⭐ Featured projects
 
-One of these is a flagship product; the others are where the journey started. All of them taught me something.
+Two shipped products I actively build and maintain.
 
 | Project | What it is | Stack | Links |
 |---|---|---|---|
 | 🌿 **[Clara — کلارا](https://github.com/behnoudet/clara)** | A Persian AI study mentor for students, language learners and professionals: AI chat with memory, daily/weekly planning, quiz & flashcard generation, PDF tools, reminders and study groups. One backend powers a Telegram bot, web/PWA, Android and Windows apps. | JavaScript · Cloudflare Workers · Gemini · React Native · Electron | [Web app](https://clara.iphr.qzz.io/app) · [Telegram](https://t.me/ClaraStudyBot) · [Downloads](https://github.com/behnoudet/clara/releases/latest) |
-| ⚡ **[Relay Academy — آکادمی رله و حفاظت](https://github.com/behnoudet/relay-academy)** | A Persian online academy for electrical protection, relay testing and commissioning: courses & lessons, student dashboard, quizzes, support tickets, announcements and a full admin panel. | Next.js · React · TypeScript · OpenNext · Cloudflare Workers · D1 | [Live site](https://relay.iphr.qzz.io) · [Fallback](https://relay-academy.behnoudet.workers.dev) · [Repository](https://github.com/behnoudet/relay-academy) |
-| 📋 **[ToDolist](https://github.com/behnoudet/ToDolist)** | An early vanilla-JS to-do list app — add tasks with a name and description, persisted in the browser with `localStorage`. Small, but it's where DOM work and client-side state first clicked. | HTML · CSS · JavaScript | [Repository](https://github.com/behnoudet/ToDolist) |
-| 🌐 **[Behnoud](https://github.com/behnoudet/Behnoud)** | My first personal website: a hand-built landing page with custom fonts, background imagery and social links — pure HTML/CSS with a sprinkle of JS. | HTML · CSS · JavaScript | [Repository](https://github.com/behnoudet/Behnoud) |
+| ⚡ **[Relay Academy — آکادمی رله و حفاظت](https://github.com/behnoudet/relay-academy)** | A Persian online academy for electrical protection, relay testing and commissioning: courses & lessons, student dashboard, quizzes, support tickets, announcements and a full admin panel. | Next.js · React · TypeScript · OpenNext · Cloudflare Workers · D1 | [Live site](https://relay.iphr.qzz.io) · [Repository](https://github.com/behnoudet/relay-academy) |
 | 🚧 **Next up** | More bots, automation tools and open experiments are on the way — this profile is where they'll land first. | — | [Follow along](https://github.com/behnoudet?tab=repositories) |
 
 ---
@@ -123,12 +121,10 @@ One of these is a flagship product; the others are where the journey started. Al
 
 | When | Milestone |
 |---|---|
-| 2024 | First personal website — hand-written HTML/CSS landing page ([Behnoud](https://github.com/behnoudet/Behnoud)) |
-| 2024 | First interactive app — vanilla-JS [ToDolist](https://github.com/behnoudet/ToDolist) with `localStorage` |
 | 2026 | First full product — [Clara](https://github.com/behnoudet/clara), an AI mentor across Telegram, web, Android and Windows |
 | 2026 | [Relay Academy](https://github.com/behnoudet/relay-academy) — a Next.js e-learning platform for electrical protection on Cloudflare Workers |
 
-*From a landing page to a shipped product — and still just getting started. از یک صفحهٔ ساده تا یک محصول واقعی؛ و این تازه شروعشه.*
+*Two shipped products — and still just getting started. دو محصول واقعی؛ و این تازه شروعشه.*
 
 ---
 
