@@ -6,8 +6,6 @@
 
 **Developer building AI products, Telegram bots, mobile & web apps — and learning in public.**
 
-*سلام! من بهنودم — توسعه‌دهنده‌ای که محصول‌های هوش مصنوعی، بات و اپلیکیشن می‌سازد و مسیر یادگیری‌اش را همین‌جا به اشتراک می‌گذارد.*
-
 [![GitHub](https://img.shields.io/badge/GitHub-behnoudet-181717?style=for-the-badge&logo=github)](https://github.com/behnoudet)
 [![Focus](https://img.shields.io/badge/Focus-AI_%C2%B7_Bots_%C2%B7_Apps-12b374?style=for-the-badge)](#-what-i-build)
 [![Learning in public](https://img.shields.io/badge/Learning-in_public-0a7a4c?style=for-the-badge)](#-currently-building--learning)
