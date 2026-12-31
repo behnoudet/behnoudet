@@ -16,10 +16,12 @@
 [![⚡ Relay Academy — Live](https://img.shields.io/badge/%E2%9A%A1_Relay_Academy-relay.iphr.qzz.io-f59e0b?style=for-the-badge)](https://relay.iphr.qzz.io)
 [![⚡ Relay Academy — Repo](https://img.shields.io/badge/%E2%9A%A1_Relay_Academy-Repository-181717?style=for-the-badge&logo=github)](https://github.com/behnoudet/relay-academy)
 [![🪶 Poet Bot — Telegram](https://img.shields.io/badge/%F0%9F%AA%B6_Poet_Bot-%40PoeettBot-7c5cff?style=for-the-badge&logo=telegram)](https://t.me/PoeettBot)
+[![✏️ InkOverlay — Download](https://img.shields.io/badge/%E2%9C%8F%EF%B8%8F_InkOverlay-Download_exe-6366f1?style=for-the-badge&logo=windows)](https://github.com/behnoudet/inkoverlay/releases/latest)
 
 🌿 **Clara:** [clara.iphr.qzz.io/app](https://clara.iphr.qzz.io/app) · [github.com/behnoudet/clara](https://github.com/behnoudet/clara)
 ⚡ **Relay Academy — آکادمی رله و حفاظت:** [relay.iphr.qzz.io](https://relay.iphr.qzz.io) · [github.com/behnoudet/relay-academy](https://github.com/behnoudet/relay-academy)
 🪶 **Poet Bot — بات شعر فارسی:** [t.me/PoeettBot](https://t.me/PoeettBot) · [github.com/behnoudet/poet-bot](https://github.com/behnoudet/poet-bot)
+✏️ **InkOverlay — قلم روی صفحه:** [github.com/behnoudet/inkoverlay](https://github.com/behnoudet/inkoverlay) · [Download](https://github.com/behnoudet/inkoverlay/releases/latest)
 
 </div>
 
@@ -63,6 +65,7 @@ Shipped products I actively build and maintain.
 | 🌿 **[Clara — کلارا](https://github.com/behnoudet/clara)** | A Persian AI study mentor for students, language learners and professionals: AI chat with memory, daily/weekly planning, quiz & flashcard generation, PDF tools, reminders and study groups. One backend powers a Telegram bot, web/PWA, Android and Windows apps. | JavaScript · Cloudflare Workers · Gemini · React Native · Electron | [Web app](https://clara.iphr.qzz.io/app) · [Telegram](https://t.me/ClaraStudyBot) · [Downloads](https://github.com/behnoudet/clara/releases/latest) |
 | ⚡ **[Relay Academy — آکادمی رله و حفاظت](https://github.com/behnoudet/relay-academy)** | A Persian online academy for electrical protection, relay testing and commissioning: courses & lessons, student dashboard, quizzes, support tickets, announcements and a full admin panel. | Next.js · React · TypeScript · OpenNext · Cloudflare Workers · D1 | [Live site](https://relay.iphr.qzz.io) · [Repository](https://github.com/behnoudet/relay-academy) |
 | 🪶 **[Poet Bot — بات شعر](https://github.com/behnoudet/poet-bot)** | A Persian-first Telegram bot for poetry channels: classic & modern verse from 55 built-in poets (searchable across 254 Ganjoor poets), priority for very famous poems, per-channel settings, taste learning and a Persian RTL mini-app panel. | JavaScript · Cloudflare Workers · KV · Telegram Mini App · Gemini | [Telegram bot](https://t.me/PoeettBot) · [Repository](https://github.com/behnoudet/poet-bot) |
+| ✏️ **[InkOverlay — قلم روی صفحه](https://github.com/behnoudet/inkoverlay)** | A lightweight Epic Pen-style screen annotation app for Windows: draw over any app with stylus pressure or mouse, perfect-freehand ink, multiple pencils, flat highlighter, Persian RTL text with embedded Vazirmatn, dockable horizontal/vertical toolbar and auto-clearing ink — one ~800 KB exe, no install. | Rust · Win32 · Direct2D/DirectWrite · perfect-freehand | [Download](https://github.com/behnoudet/inkoverlay/releases/latest) · [Repository](https://github.com/behnoudet/inkoverlay) |
 | 🚧 **Next up** | More bots, automation tools and open experiments are on the way — this profile is where they'll land first. | — | [Follow along](https://github.com/behnoudet?tab=repositories) |
 
 ---
@@ -134,6 +137,7 @@ Shipped products I actively build and maintain.
 | 2026 | First full product — [Clara](https://github.com/behnoudet/clara), an AI mentor across Telegram, web, Android and Windows |
 | 2026 | [Relay Academy](https://github.com/behnoudet/relay-academy) — a Next.js e-learning platform for electrical protection on Cloudflare Workers |
 | 2026 | [Poet Bot](https://github.com/behnoudet/poet-bot) — Persian poetry for Telegram channels, with a mini-app settings panel |
+| 2026 | [InkOverlay](https://github.com/behnoudet/inkoverlay) — a native Rust screen-annotation app for Windows with pressure ink and Persian text |
 
 *Two shipped products — and still just getting started. دو محصول واقعی؛ و این تازه شروعشه.*
 
